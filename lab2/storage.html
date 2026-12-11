@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Склад</title>
+    <link rel="stylesheet" href="../css/site.css">
+</head>
+<body>
+<div class="site">
+    <header class="site-header">
+        <a class="back" href="../index.html">← Усі лабораторні</a>
+        <h1>Лабораторна робота №2</h1>
+        <p>Тема: Робота зі списками, таблицями, зображенням в HTML</p>
+            <p class="author">Цьомах Віктор</p>
+    </header>
+
+    <div class="layout">
+        <aside class="sidebar">
+            <p class="menu-title">Меню</p>
+            <nav aria-label="Меню">
+                <ul class="menu">
+                    <li><a href="index.html">Головна</a></li>
+                    <li><a href="physics.html">Фізика</a></li>
+                    <li><a href="storage.html" class="current" aria-current="page">Склад</a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <main class="content">
+            <h2>Склад</h2>
+            <table class="data">
+                <caption>Рахунок</caption>
+                <thead>
+                    <tr><th>Артикул</th><th class="num">Кількість</th><th class="num">Ціна</th><th class="num">Сума</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td>Продукт А</td><td class="num">96</td><td class="num">263</td><td class="num">25248</td></tr>
+                    <tr><td>Продукт Б</td><td class="num">153</td><td class="num">64</td><td class="num">9792</td></tr>
+                    <tr><td>Продукт В</td><td class="num">32</td><td class="num">1203</td><td class="num">38496</td></tr>
+                </tbody>
+                <tfoot>
+                    <tr><td><u>Всього</u></td><td class="num">281</td><td class="num">—</td><td class="num">73536</td></tr>
+                </tfoot>
+            </table>
+        </main>
+    </div>
+
+    <footer class="site-footer">Інформатика · Лабораторна робота №2</footer>
+</div>
+
+</body>
+</html>

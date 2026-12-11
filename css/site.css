@@ -1,0 +1,213 @@
+/* Спільний стиль для головної та лаб 2, 4, 5.
+   Розміри: ширини та відступи — у %, шрифти — у rem/em, висоти — у vh/em. Піксельні лише тонкі рамки 1px. */
+*, *::before, *::after { box-sizing: border-box; }
+
+:root {
+    --ink: #1d2a44;
+    --muted: #5b6577;
+    --paper: #f4f6fa;
+    --card: #ffffff;
+    --line: #d9dee8;
+    --accent: #0f766e;
+    --accent-soft: #e3f3f1;
+    --warn: #b45309;
+    --warn-soft: #fdf1e1;
+    --error: #b42318;
+    --error-soft: #fdeceb;
+}
+
+html { font-size: 100%; }
+
+body {
+    margin: 0;
+    font-family: "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif;
+    line-height: 1.6;
+    color: var(--ink);
+    background: var(--paper);
+}
+
+.site {
+    width: 92%;
+    max-width: 75rem;
+    margin: 0 auto;
+    padding: 2% 0;
+}
+
+/* ---------- шапка ---------- */
+.site-header {
+    background: var(--ink);
+    color: #fff;
+    padding: 2.5% 3%;
+    border-radius: 0.5rem 0.5rem 0 0;
+}
+.site-header .back {
+    color: #bcd7d4;
+    text-decoration: none;
+    font-size: 0.9rem;
+}
+.site-header .back:hover { text-decoration: underline; }
+.site-header h1 { margin: 0.4rem 0 0.2rem; font-size: 1.7rem; line-height: 1.25; }
+.site-header p { margin: 0; color: #cfd6e4; }
+.site-header .author { margin-top: 0.6rem; font-style: italic; font-size: 0.95rem; text-align: right; }
+
+/* ---------- каркас: меню + вміст ---------- */
+.layout {
+    display: flex;
+    align-items: flex-start;
+    gap: 2%;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-top: 0;
+    padding: 2% 3%;
+    min-height: 50vh;
+}
+.sidebar { flex: 0 0 24%; max-width: 24%; }
+.content { flex: 1 1 74%; min-width: 0; }
+
+.menu { list-style: none; margin: 0; padding: 0; border: 1px solid var(--line); border-radius: 0.5rem; overflow: hidden; }
+.menu li + li { border-top: 1px solid var(--line); }
+.menu a {
+    display: block;
+    padding: 0.7rem 1rem;
+    color: var(--ink);
+    text-decoration: none;
+}
+.menu a:hover { background: var(--paper); }
+.menu a.current { background: var(--accent-soft); color: var(--accent); font-weight: 600; box-shadow: inset 0.25rem 0 0 var(--accent); }
+.menu-title { margin: 0 0 0.6rem; font-size: 0.95rem; color: var(--muted); font-weight: 600; }
+
+.content h2 { margin-top: 0; font-size: 1.4rem; }
+.content h3 { font-size: 1.1rem; }
+.lead { color: var(--muted); }
+
+a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible {
+    outline: 0.15rem solid var(--accent);
+    outline-offset: 0.1rem;
+}
+
+/* ---------- блоки завдань ---------- */
+.task {
+    border: 1px solid var(--line);
+    border-radius: 0.5rem;
+    padding: 2% 3%;
+    margin: 0 0 2%;
+    background: #fff;
+}
+.task > h3:first-child { margin-top: 0; }
+
+/* ---------- форми ---------- */
+.field { display: flex; flex-wrap: wrap; align-items: center; gap: 1% 2%; margin: 0 0 1.2%; }
+.field label { flex: 0 0 30%; max-width: 100%; font-weight: 600; }
+.field input[type="text"],
+.field input[type="number"],
+.field input[type="password"] {
+    flex: 1 1 40%;
+    min-width: 0;
+    padding: 0.55rem 0.7rem;
+    font: inherit;
+    border: 1px solid #aeb7c7;
+    border-radius: 0.35rem;
+    background: #fff;
+}
+.field input:focus { border-color: var(--accent); }
+.actions { display: flex; flex-wrap: wrap; gap: 2%; margin-top: 1.5%; }
+
+button, .btn {
+    font: inherit;
+    padding: 0.55rem 1.2rem;
+    border: 1px solid var(--accent);
+    background: var(--accent);
+    color: #fff;
+    border-radius: 0.35rem;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+}
+button:hover, .btn:hover { filter: brightness(1.1); }
+button.secondary, input[type="reset"] { background: #fff; color: var(--accent); border: 1px solid var(--accent); font: inherit; padding: 0.55rem 1.2rem; border-radius: 0.35rem; cursor: pointer; }
+
+/* ---------- результат на сторінці (замість alert) ---------- */
+.result {
+    margin-top: 2%;
+    padding: 1.5% 2.5%;
+    border-radius: 0.4rem;
+    border: 1px solid var(--line);
+    background: var(--paper);
+    white-space: pre-line;
+}
+.result:empty { display: none; }
+.result.ok    { background: var(--accent-soft); border-color: #9ed3cd; color: #0b4f49; }
+.result.warn  { background: var(--warn-soft);   border-color: #efc58d; color: #7a3a05; }
+.result.error { background: var(--error-soft);  border-color: #f0b3ae; color: #7d1810; }
+
+/* ---------- таблиці ---------- */
+table.data { width: 100%; border-collapse: collapse; margin: 1% 0; }
+table.data caption { font-weight: 700; text-align: center; padding: 1% 0; text-decoration: underline; }
+table.data th, table.data td { border: 1px solid var(--line); padding: 1.2% 2%; text-align: left; }
+table.data th { background: var(--paper); font-style: italic; }
+table.data td.num, table.data th.num { text-align: right; }
+table.data tfoot td { font-weight: 700; background: var(--accent-soft); }
+
+/* ---------- картки на головній ---------- */
+.cards { display: flex; flex-wrap: wrap; gap: 2%; margin: 0; padding: 0; list-style: none; }
+.cards li { flex: 1 1 47%; margin-bottom: 2%; }
+.cards a {
+    display: block;
+    height: 100%;
+    padding: 4%;
+    border: 1px solid var(--line);
+    border-left: 0.3rem solid var(--accent);
+    border-radius: 0.5rem;
+    color: inherit;
+    text-decoration: none;
+    background: #fff;
+}
+.cards a:hover { background: var(--paper); }
+.cards strong { display: block; font-size: 1.1rem; }
+.cards span { color: var(--muted); font-size: 0.95rem; }
+
+/* ---------- висновок ---------- */
+.conclusion { border-left: 0.3rem solid var(--accent); background: var(--accent-soft); padding: 1.5% 3%; border-radius: 0 0.4rem 0.4rem 0; }
+.conclusion h3 { margin-top: 0; }
+
+/* ---------- фізична задача ---------- */
+.solution { text-align: center; }
+.solution .given { font-style: italic; }
+
+/* ---------- лаба 4: втікаюча кнопка ---------- */
+.playground { position: relative; height: 4.5rem; border: 1px dashed #aeb7c7; border-radius: 0.4rem; margin: 1% 0; }
+.playground a {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    padding: 0.45rem 1.3rem;
+    border-radius: 0.35rem;
+    text-decoration: none;
+    font-weight: 600;
+}
+.playground .yes { left: 5%;  background: var(--accent); color: #fff; }
+.playground .no  { left: 25%; background: var(--error-soft); color: var(--error); border: 1px solid #f0b3ae; transition: left 0.25s ease; }
+
+.clock { font-size: 2rem; font-variant-numeric: tabular-nums; font-weight: 600; }
+
+/* ---------- підвал ---------- */
+.site-footer {
+    background: var(--ink);
+    color: #cfd6e4;
+    padding: 1.5% 3%;
+    border-radius: 0 0 0.5rem 0.5rem;
+    font-size: 0.9rem;
+}
+.site-footer a { color: #bcd7d4; }
+
+/* ---------- вузькі екрани ---------- */
+@media (max-width: 45em) {
+    .layout { flex-direction: column; padding: 4%; }
+    .sidebar { flex-basis: auto; max-width: 100%; width: 100%; margin-bottom: 4%; }
+    .content { width: 100%; }
+    .field label { flex-basis: 100%; }
+    .cards li { flex-basis: 100%; }
+}
+@media (prefers-reduced-motion: reduce) {
+    .playground .no { transition: none; }
+}

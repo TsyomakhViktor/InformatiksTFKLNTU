@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Завдання 2.1</title>
+    <link rel="stylesheet" href="../css/site.css">
+</head>
+<body>
+<div class="site">
+    <header class="site-header">
+        <a class="back" href="../index.html">← Усі лабораторні</a>
+        <h1>Лабораторна робота №5</h1>
+        <p>Тема: Умовні конструкції if…else та логічні оператори в JavaScript</p>
+            <p class="author">Цьомах Віктор</p>
+    </header>
+
+    <div class="layout">
+        <aside class="sidebar">
+            <p class="menu-title">Завдання</p>
+            <nav aria-label="Завдання">
+                <ul class="menu">
+                    <li><a href="index.html">Про роботу</a></li>
+                    <li><a href="lr5_1.html">1. Квартири (if…else)</a></li>
+                    <li><a href="lr5_2_1.html" class="current" aria-current="page">2.1. Два числа</a></li>
+                    <li><a href="lr5_2_3.html">2.3. Мінімум і максимум</a></li>
+                    <li><a href="lr5_2_5.html">2.5. Квадрати</a></li>
+                    <li><a href="lr5_2_7.html">2.7. Квадратне рівняння</a></li>
+                    <li><a href="lr5_2_9.html">2.9. Логін і пароль</a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <main class="content">
+            <h2>Завдання 2.1</h2>
+            <p>Введіть два числа. Якщо друге більше за перше, воно стає рівним нулю.</p>
+            <div id="form">
+                <div class="field">
+                <label for="a">Перше число</label>
+                <input type="number" id="a" step="any" >
+            </div>
+                <div class="field">
+                <label for="b">Друге число</label>
+                <input type="number" id="b" step="any" >
+            </div>
+                <div class="actions"><button type="button" id="run">Обчислити</button></div>
+            </div>
+            <div class="result" id="out" role="status" aria-live="polite"></div>
+        </main>
+    </div>
+
+    <footer class="site-footer">Інформатика · Лабораторна робота №5</footer>
+</div>
+    <script src="../js/ui.js"></script>
+    <script src="lr5_2_1.js"></script>
+</body>
+</html>

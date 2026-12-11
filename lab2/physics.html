@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Фізика</title>
+    <link rel="stylesheet" href="../css/site.css">
+</head>
+<body>
+<div class="site">
+    <header class="site-header">
+        <a class="back" href="../index.html">← Усі лабораторні</a>
+        <h1>Лабораторна робота №2</h1>
+        <p>Тема: Робота зі списками, таблицями, зображенням в HTML</p>
+            <p class="author">Цьомах Віктор</p>
+    </header>
+
+    <div class="layout">
+        <aside class="sidebar">
+            <p class="menu-title">Меню</p>
+            <nav aria-label="Меню">
+                <ul class="menu">
+                    <li><a href="index.html">Головна</a></li>
+                    <li><a href="physics.html" class="current" aria-current="page">Фізика</a></li>
+                    <li><a href="storage.html">Склад</a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <main class="content">
+            <article class="solution">
+                <h2>Фізика</h2>
+                <p>Літак ІЛ-62 має чотири двигуни, сила тяги кожного 103 кН. Яка корисна потужність двигунів при польоті літака зі швидкістю 864 км/год?</p>
+                <p class="given">
+                    Дано: v = 864 км/год = 240 м/с<br>
+                    F<sub>1</sub> = 103 кН = 1,03·10<sup>5</sup> Н, n = 4<br>
+                    Знайти: N – ?
+                </p>
+                <p><b>Розв’язання:</b> корисна потужність N двигунів дорівнює відношенню механічної роботи A до часу t: N = A/t. Механічна робота дорівнює A = F·s, тому</p>
+                <p>N = F·s / t, а оскільки v = s / t, то N = F·v.</p>
+                <p>Сумарна сила тяги чотирьох двигунів: F = 4·F<sub>1</sub> = 4,12·10<sup>5</sup> Н.</p>
+                <p>N = 4,12·10<sup>5</sup> Н · 240 м/с ≈ 9,9·10<sup>7</sup> Вт ≈ 99 МВт.</p>
+                <p><b>Відповідь: N ≈ 99 МВт</b> (один двигун дає ≈ 24,7 МВт).</p>
+            </article>
+        </main>
+    </div>
+
+    <footer class="site-footer">Інформатика · Лабораторна робота №2</footer>
+</div>
+
+</body>
+</html>

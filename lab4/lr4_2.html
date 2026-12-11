@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Завдання 2</title>
+    <link rel="stylesheet" href="../css/site.css">
+</head>
+<body>
+<div class="site">
+    <header class="site-header">
+        <a class="back" href="../index.html">← Усі лабораторні</a>
+        <h1>Лабораторна робота №4</h1>
+        <p>Тема: Основи JavaScript — скрипти в HTML, події, форми</p>
+            <p class="author">Цьомах Віктор</p>
+    </header>
+
+    <div class="layout">
+        <aside class="sidebar">
+            <p class="menu-title">Завдання</p>
+            <nav aria-label="Завдання">
+                <ul class="menu">
+                    <li><a href="index.html">Завдання 3 — події та форми</a></li>
+                    <li><a href="lr4_1.html">Завдання 1 — скрипт у HTML</a></li>
+                    <li><a href="lr4_2.html" class="current" aria-current="page">Завдання 2 — кнопки</a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <main class="content">
+            <h2>Завдання 2</h2>
+            <p>Натисніть кнопку — повідомлення з’явиться нижче, на самій сторінці.</p>
+            <div class="actions">
+                <button type="button" id="btn1">Click me</button>
+                <button type="button" id="btn2" class="secondary">Це подія JavaScript</button>
+            </div>
+            <div class="result" id="out" role="status" aria-live="polite"></div>
+        </main>
+    </div>
+
+    <footer class="site-footer">Інформатика · Лабораторна робота №4</footer>
+</div>
+    <script src="../js/ui.js"></script>
+    <script src="lr4_2.js"></script>
+</body>
+</html>

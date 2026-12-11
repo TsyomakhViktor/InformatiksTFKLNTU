@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Завдання 3</title>
+    <link rel="stylesheet" href="../css/site.css">
+</head>
+<body>
+<div class="site">
+    <header class="site-header">
+        <a class="back" href="../index.html">← Усі лабораторні</a>
+        <h1>Лабораторна робота №4</h1>
+        <p>Тема: Основи JavaScript — скрипти в HTML, події, форми</p>
+            <p class="author">Цьомах Віктор</p>
+    </header>
+
+    <div class="layout">
+        <aside class="sidebar">
+            <p class="menu-title">Завдання</p>
+            <nav aria-label="Завдання">
+                <ul class="menu">
+                    <li><a href="index.html" class="current" aria-current="page">Завдання 3 — події та форми</a></li>
+                    <li><a href="lr4_1.html">Завдання 1 — скрипт у HTML</a></li>
+                    <li><a href="lr4_2.html">Завдання 2 — кнопки</a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <main class="content">
+            <h2>Завдання 3</h2>
+
+            <section class="task">
+                <h3>Блок 1. Поточний час</h3>
+                <div class="clock" id="clock" aria-label="Поточний час">--.--.--</div>
+            </section>
+
+            <section class="task">
+                <h3>Блок 2. Посилання з повідомленням</h3>
+                <p><a href="#" id="warnLink">Нажми тут</a></p>
+                <div class="result" id="out2" role="status" aria-live="polite"></div>
+            </section>
+
+            <section class="task">
+                <h3>Блок 3. Форма</h3>
+                <form id="fillForm">
+                    <div class="field">
+                        <input type="text" id="fillField" size="30" aria-label="Поле для тексту">
+                    </div>
+                    <div class="actions">
+                        <button type="submit">Заповнити</button>
+                        <input type="reset" value="Очистити">
+                    </div>
+                </form>
+            </section>
+
+            <section class="task">
+                <h3>Блок 4. Кнопка</h3>
+                <button type="button" id="plainBtn">Кнопка</button>
+                <div class="result" id="out4" role="status" aria-live="polite"></div>
+            </section>
+
+            <section class="task">
+                <h3>Блок 5. Вам сподобався мій сайт?</h3>
+                <div class="playground">
+                    <a href="#" class="yes" id="yesLink">да</a>
+                    <a href="#" class="no" id="noLink">ні</a>
+                </div>
+                <div class="result" id="out5" role="status" aria-live="polite"></div>
+            </section>
+
+            <section class="task">
+                <h3>Блок 6. Вік</h3>
+                <div class="field">
+                    <label for="age">Скільки вам років?</label>
+                    <input type="number" id="age" min="0" step="1">
+                </div>
+                <div class="actions"><button type="button" id="ageBtn">Перевірити</button></div>
+                <div class="result" id="out6" role="status" aria-live="polite"></div>
+            </section>
+        </main>
+    </div>
+
+    <footer class="site-footer">Інформатика · Лабораторна робота №4</footer>
+</div>
+    <script src="../js/ui.js"></script>
+    <script src="lr4_3.js"></script>
+</body>
+</html>
